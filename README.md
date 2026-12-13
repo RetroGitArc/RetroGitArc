@@ -1,26 +1,9 @@
-## Heya There Users :]
+## Hello. ##
 
-> Myself RetroArc, 19y/o OpenSUSE tumbleweed user (on VMware) and humble programmer only knowing .c and .sh for the time.
+> 20y/o Manjaro Linux user (on VMware), C, Bash and Python coder for the time.
 
-> Interested in UI/UX Designing and also in Biotechnology field in university.
+> Trying to be an open source dev while also in Biotechnology field in university.
 
-> Creator & Maintainer of **Perfetch V-1.1.0 - New Major Update provided.**
+> Developer of **Perfetch V-1.1.0** | New updates incoming.
 
-> Still building character...
-
-> Will be uploading and updating more in future... till then, enjoy.
-
-<!--
-**RetroGitArc/RetroGitArc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> Auf Wiedersehen, user. 
